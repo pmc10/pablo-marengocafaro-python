@@ -55,3 +55,5 @@ for skip_msg in skipped_rows:
 print("\nClean data:")
 for item in clean_rows:
     print(f"  {item['name']} | {item['category']} | ${item['amount']:.2f}")
+pass
+print()
