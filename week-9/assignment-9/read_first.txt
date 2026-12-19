@@ -1,0 +1,35 @@
+=== Task A: Read a saved response ===
+
+1. Top-level value and keys:
+The top-level value is a dictionary (dict). To reach the list of countries, you follow the keys "data" and then "objects": data["data"]["objects"].
+
+2. Expression for Japan's capital ("Tokyo"):
+data["data"]["objects"][i]["capitals"][0]["name"]
+
+3. Two places without a capital and how they differ:
+- Antarctica: Has the "capitals" key, whose value is an empty list: [].
+- Bouvet Island: Does not have the "capitals" key at all in its dictionary.
+
+4. Predict & Run:
+- First print: 13 (total number of places in the file).
+- Second print: Germany (the common name of the first country).
+- Third print: Throws a KeyError: 'capitals' (or prints [] depending on the index).
+
+=== Task B: Judge code you did not write ===
+
+1 & 2. Predict & Run:
+The practice file crashes with an IndexError: list index out of range (or KeyError: 'capitals') and prints nothing.
+
+3. Explain:
+The error happens when the loop reaches a place with no capital (like Antarctica or Bouvet Island), so country["capitals"][0] fails. The program did not print the countries before it because parse_countries() builds the entire list in memory before returning it; since it crashed mid-loop, it never reached the return statement.
+
+4. Fix:
+"capital": country["capitals"][0]["name"] if country.get("capitals") else "N/A",
+
+5. Read (KeyError: 'data' traceback):
+- Step-by-step: The student forgot to set REST_COUNTRIES_API_KEY, so API_KEY was None. fetch_data() sent "Bearer None", and the API returned a 401 status code with an error dictionary ({'errors': [...]}) instead of country data. fetch_data() returned that error dict without checking the status code, so parse_countries() crashed with KeyError: 'data'.
+- Change to fetch_data(): Check if API_KEY exists before making the request, and verify that response.status_code == 200 before calling response.json().
+
+6. Judge (Two reasons to test with a saved file):
+- It saves your monthly API request quota (1,000 limit) and runs much faster without needing an internet connection.
+- It provides consistent, predictable data (including edge cases like missing capitals) so tests always behave the same way.

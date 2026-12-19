@@ -1,0 +1,87 @@
+{
+  "data": {
+    "meta": {
+      "more": false,
+      "count": 13
+    },
+    "objects": [
+      {
+        "names": { "common": "Germany" },
+        "capitals": [{ "name": "Berlin" }],
+        "region": "Europe",
+        "population": 83240525
+      },
+      {
+        "names": { "common": "Japan" },
+        "capitals": [{ "name": "Tokyo" }],
+        "region": "Asia",
+        "population": 125836021
+      },
+      {
+        "names": { "common": "Brazil" },
+        "capitals": [{ "name": "Brasília" }],
+        "region": "Americas",
+        "population": 212559409
+      },
+      {
+        "names": { "common": "Canada" },
+        "capitals": [{ "name": "Ottawa" }],
+        "region": "Americas",
+        "population": 38005238
+      },
+      {
+        "names": { "common": "Australia" },
+        "capitals": [{ "name": "Canberra" }],
+        "region": "Oceania",
+        "population": 25687041
+      },
+      {
+        "names": { "common": "France" },
+        "capitals": [{ "name": "Paris" }],
+        "region": "Europe",
+        "population": 67391582
+      },
+      {
+        "names": { "common": "Nigeria" },
+        "capitals": [{ "name": "Abuja" }],
+        "region": "Africa",
+        "population": 206139589
+      },
+      {
+        "names": { "common": "India" },
+        "capitals": [{ "name": "New Delhi" }],
+        "region": "Asia",
+        "population": 1380004385
+      },
+      {
+        "names": { "common": "Bouvet Island" },
+        "region": "Antarctic",
+        "population": 0
+      },
+      {
+        "names": { "common": "Antarctica" },
+        "capitals": [],
+        "region": "Antarctic",
+        "population": 1000
+      },
+      {
+        "names": { "common": "Spain" },
+        "capitals": [{ "name": "Madrid" }],
+        "region": "Europe",
+        "population": 47351567
+      },
+      {
+        "names": { "common": "Kenya" },
+        "capitals": [{ "name": "Nairobi" }],
+        "region": "Africa",
+        "population": 53771300
+      },
+      {
+        "names": { "common": "Argentina" },
+        "capitals": [{ "name": "Buenos Aires" }],
+        "region": "Americas",
+        "population": 45376763
+      }
+    ]
+  }
+}
