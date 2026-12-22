@@ -1,6 +1,6 @@
 import requests
 
-url = "https://thisurldoesnotexist.example.com)"
+url = "https://thisurldoesnotexist.example.com"
 
 try:
     response = requests.get(url, timeout=5)
