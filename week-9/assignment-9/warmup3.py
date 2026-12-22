@@ -1,13 +1,13 @@
+import os
 import requests
 
-url = "https://thisurldoesnotexist.example.com)"
+api_key = os.environ.get("REST_COUNTRIES_API_KEY")
+url = "https://api.restcountries.com/countries/v5/region/Europe?response_fields=names.common,population"
+headers = {"Authorization": f"Bearer {api_key}"}
 
-try:
-    response = requests.get(url, timeout=5)
-    if response.status_code == 200:
-        print(response.json())
-    else:
-        print(f"Error: Server returned status code {response.status_code}")
-except requests.exceptions.RequestException:
-    print("Error: Could not reach the server. Check your connection and try again.")
+response = requests.get(url, headers=headers)
+data = response.json()
+countries = data["data"]["objects"]
 
+for item in countries[:10]:
+    print(item["names"]["common"])
